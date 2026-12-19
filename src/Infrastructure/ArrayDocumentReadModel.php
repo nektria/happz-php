@@ -142,7 +142,7 @@ class ArrayDocumentReadModel extends ReadModel
     }
 
     /**
-     * @param mixed[] $data
+     * @param array<int, array<string, scalar>> $data
      * @return DocumentCollection<ArrayDocument>
      */
     private function build(array $data): DocumentCollection

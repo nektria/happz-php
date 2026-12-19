@@ -6,7 +6,10 @@ namespace Xgc\Dto;
 
 readonly class ArrayDocument extends Document
 {
-    public function __construct(public mixed $data = [])
+    /**
+     * @param mixed[] $data
+     */
+    public function __construct(public array $data = [])
     {
     }
 
